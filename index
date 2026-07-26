@@ -1,0 +1,546 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+MPX V3 | Arquitetura Experimental de Processamento
+</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet" href="css/menu.css">
+
+<link rel="stylesheet" href="css/cards.css">
+
+<link rel="stylesheet" href="css/timeline.css">
+
+<link rel="stylesheet" href="css/responsive.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@300;400;500;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- =================================================== -->
+<!-- MENU -->
+<!-- =================================================== -->
+
+<header>
+
+<div class="logo">
+
+<h1>MPX V3</h1>
+
+<span>
+Arquitetura Experimental de Processamento
+</span>
+
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Início</a></li>
+
+<li><a href="sobre.html">Projeto</a></li>
+
+<li><a href="tecnologia.html">Tecnologia</a></li>
+
+<li><a href="desenvolvimento.html">Desenvolvimento</a></li>
+
+<li><a href="laboratorio.html">Laboratório</a></li>
+
+<li><a href="roadmap.html">Roadmap</a></li>
+
+<li><a href="simulacoes.html">Simulações</a></li>
+
+<li><a href="galeria.html">Galeria</a></li>
+
+<li><a href="downloads.html">Downloads</a></li>
+
+<li><a href="publicacoes.html">Publicações</a></li>
+
+<li><a href="apoiadores.html">Apoiadores</a></li>
+
+<li><a href="contato.html">Contato</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<!-- =================================================== -->
+<!-- HERO -->
+<!-- =================================================== -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h2>
+
+PESQUISANDO HOJE
+
+<br>
+
+A TECNOLOGIA
+
+<br>
+
+DO AMANHÃ
+
+</h2>
+
+<p>
+
+O MPX V3 é um projeto independente de pesquisa
+e desenvolvimento voltado para a criação de
+uma nova arquitetura experimental de processamento.
+
+Cada módulo é desenvolvido,
+testado,
+documentado
+e validado,
+permitindo que a evolução seja registrada de forma transparente.
+
+</p>
+
+<div class="botoes">
+
+<a href="sobre.html"
+class="btn">
+
+Conheça o Projeto
+
+</a>
+
+<a href="cronologia.html"
+class="btn2">
+
+Acompanhe a Evolução
+
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img src="imagens/mpx_principal.png"
+alt="Processador MPX V3">
+
+</div>
+
+</section>
+
+<!-- =================================================== -->
+<!-- INDICADORES -->
+<!-- =================================================== -->
+
+<section class="indicadores">
+
+<div class="card">
+
+<h3>Módulos</h3>
+
+<h1>12</h1>
+
+<p>Desenvolvidos</p>
+
+</div>
+
+<div class="card">
+
+<h3>Horas</h3>
+
+<h1>365</h1>
+
+<p>Pesquisa</p>
+
+</div>
+
+<div class="card">
+
+<h3>Código</h3>
+
+<h1>5.000+</h1>
+
+<p>Linhas</p>
+
+</div>
+
+<div class="card">
+
+<h3>Versão</h3>
+
+<h1>V3</h1>
+
+<p>Atual</p>
+
+</div>
+
+</section>
+
+<!-- =================================================== -->
+<!-- MENU RÁPIDO -->
+<!-- =================================================== -->
+
+<section class="atalhos">
+
+<div class="atalho">
+
+<a href="sobre.html">
+
+<h2>Projeto</h2>
+
+<p>
+
+Conheça a missão,
+os objetivos,
+a visão
+e a história do MPX V3.
+
+</p>
+
+</a>
+
+</div>
+
+<div class="atalho">
+
+<a href="roadmap.html">
+
+<h2>Roadmap</h2>
+
+<p>
+
+Veja todas as etapas
+do desenvolvimento.
+
+</p>
+
+</a>
+
+</div>
+
+<div class="atalho">
+
+<a href="cronologia.html">
+
+<h2>Cronologia</h2>
+
+<p>
+
+Linha do tempo
+de toda evolução.
+
+</p>
+
+</a>
+
+</div>
+
+<div class="atalho">
+
+<a href="diario.html">
+
+<h2>Diário</h2>
+
+<p>
+
+Registro diário
+do laboratório.
+
+</p>
+
+</a>
+
+</div>
+
+<div class="atalho">
+
+<a href="tecnologia.html">
+
+<h2>Tecnologia</h2>
+
+<p>
+
+Conceitos públicos
+do projeto.
+
+</p>
+
+</a>
+
+</div>
+
+<div class="atalho">
+
+<a href="laboratorio.html">
+
+<h2>Laboratório</h2>
+
+<p>
+
+Equipamentos
+
+Simulações
+
+Ambiente
+
+Pesquisa
+
+</p>
+
+</a>
+
+</div>
+
+<div class="atalho">
+
+<a href="simulacoes.html">
+
+<h2>Simulações</h2>
+
+<p>
+
+Resultados
+
+Vídeos
+
+Validações
+
+</p>
+
+</a>
+
+</div>
+
+<div class="atalho">
+
+<a href="galeria.html">
+
+<h2>Galeria</h2>
+
+<p>
+
+Diagramas
+
+Renderizações
+
+Protótipos
+
+</p>
+
+</a>
+
+</div>
+
+<div class="atalho">
+
+<a href="publicacoes.html">
+
+<h2>Publicações</h2>
+
+<p>
+
+Artigos
+
+Relatórios
+
+Notas Técnicas
+
+</p>
+
+</a>
+
+</div>
+
+<div class="atalho">
+
+<a href="downloads.html">
+
+<h2>Downloads</h2>
+
+<p>
+
+Documentos públicos
+
+Apresentações
+
+PDFs
+
+</p>
+
+</a>
+
+</div>
+
+<div class="atalho">
+
+<a href="apoiadores.html">
+
+<h2>Apoiadores</h2>
+
+<p>
+
+Ajude esta pesquisa
+a continuar evoluindo.
+
+</p>
+
+</a>
+
+</div>
+
+<div class="atalho">
+
+<a href="contato.html">
+
+<h2>Contato</h2>
+
+<p>
+
+Entre em contato
+com o pesquisador.
+
+</p>
+
+</a>
+
+</div>
+
+</section>
+
+<!-- =================================================== -->
+<!-- DESTAQUE -->
+<!-- =================================================== -->
+
+<section class="destaque">
+
+<h2>
+
+"Não estamos apenas escrevendo código.
+
+Estamos pesquisando a próxima geração da computação."
+
+</h2>
+
+<p>
+
+Projeto MPX V3
+
+Centro Virtual de Pesquisa
+
+Pesquisador Independente
+
+Brasil
+
+Desde 2026
+
+</p>
+
+</section>
+
+<!-- =================================================== -->
+<!-- RODAPÉ -->
+<!-- =================================================== -->
+
+<footer>
+
+<div>
+
+<h3>MPX V3</h3>
+
+<p>
+
+Arquitetura Experimental de Processamento
+
+</p>
+
+</div>
+
+<div>
+
+<h3>Navegação</h3>
+
+<p>
+
+Projeto
+
+Tecnologia
+
+Laboratório
+
+Roadmap
+
+Publicações
+
+Contato
+
+</p>
+
+</div>
+
+<div>
+
+<h3>Pesquisa</h3>
+
+<p>
+
+Desenvolvimento independente
+
+Documentação contínua
+
+Evolução permanente
+
+</p>
+
+</div>
+
+<div>
+
+<h3>
+
+© 2026
+
+MPX V3
+
+</h3>
+
+<p>
+
+Pesquisando hoje
+
+a tecnologia de amanhã.
+
+</p>
+
+</div>
+
+</footer>
+
+<script src="js/main.js"></script>
+
+</body>
+
+</html>
+```
